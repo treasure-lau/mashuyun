@@ -1,17 +1,19 @@
 {
   "schemaVersion": 1,
   "repository": "treasure-lau/mashuyun",
-  "currentRelease": "mashuyun-20261110-r2",
+  "currentRelease": "mashuyun-20261128-d31b81b1",
   "versions": [
     "mashuyun-20261110-r1",
-    "mashuyun-20261110-r2"
+    "mashuyun-20261110-r2",
+    "mashuyun-20261128-d31b81b1"
   ],
   "entries": {
-    "README.md": "c08f494511c96a05073ea18342070eb7c81bc4db2c7bd89b349bec4741699a2e",
+    "README.md": "decc3ac853609f9dea870539376f31863cf2c7a76343998ff0c329257d7a10c6",
     "_config.yml": "0d4576e4e6faea332f370fcf66b2d7f789f2a6333d36a0f4a64f71cae7d53d54",
     "_layouts/customer-mashuyun-20261110-r1.html": "5af08ff12716655de690af29c80a6f94b6b060ff3db0c2242423b639a8f28735",
     "_layouts/customer-mashuyun-20261110-r2.html": "1c682241734cd1ee48ef1fd886ec3227fbcbece4c97dd22d87562a4b56340166",
-    "index.md": "85ca5647bb0ccb81c97bffb1845f80259a3813cfbbc8e94a343923fe02aa4ac8",
+    "_layouts/customer-mashuyun-20261128-d31b81b1.html": "74407a1ef85c82860f47cc6ae3a5548a08c21827f9e1a84d64c95705264a1eb3",
+    "index.md": "cb8989314773450cb99767a9cc5ac6d8c6699a2f5fa5e0d9bc003f8f9843fd67",
     "versions/mashuyun-20261110-r1/assets/style.css": "502806261cc144ed01751bb541432a058e0b8cb42a917a6eda05b34f309daeb7",
     "versions/mashuyun-20261110-r1/index.md": "fba5819d6e8c7d794dc6d34df4cc9d1a6e15727baf0b59ae162a230bdc2a81c6",
     "versions/mashuyun-20261110-r1/release.json": "b84e9394870d84097cc5cd2170c1a22e0800bc77a29da65f8cf4293432e2e3a9",
@@ -31,6 +33,16 @@
     "versions/mashuyun-20261110-r2/同机部署.md": "e60c2ab3c87102a2174d9c4c2a3b0b0a3608632045e537ef6a39babd590947cd",
     "versions/mashuyun-20261110-r2/快速开始.md": "0262dc5a7f7c5324f991b0e6cf1ab7c423c663167ed70fa7924574687c652f84",
     "versions/mashuyun-20261110-r2/环境准备.md": "6dcf0bf1c4d6d4e91cf2b6359c3aa12cde812994b1a46e055f279240cdbadb40",
-    "versions/mashuyun-20261110-r2/维护与恢复.md": "b0c97d2d35f0726d652953cf98217f573be9eb1b51011583f7ecd7fec1c2a6c9"
+    "versions/mashuyun-20261110-r2/维护与恢复.md": "b0c97d2d35f0726d652953cf98217f573be9eb1b51011583f7ecd7fec1c2a6c9",
+    "versions/mashuyun-20261128-d31b81b1/assets/style.css": "502806261cc144ed01751bb541432a058e0b8cb42a917a6eda05b34f309daeb7",
+    "versions/mashuyun-20261128-d31b81b1/index.md": "65c15187efac6e4f824894f746efa208f958db756d16cd543f0620d0e9cc445e",
+    "versions/mashuyun-20261128-d31b81b1/release.json": "03fc402b5e68f555c9baa8e72cb9998d7f429dd2405c30da10a7be7373ce7ba4",
+    "versions/mashuyun-20261128-d31b81b1/仅文件服务.md": "e7e5700238e005fe0dc1e9b817180365e602375297787607bbca14ef779e3731",
+    "versions/mashuyun-20261128-d31b81b1/分机部署.md": "9f76e3a5aa96b850b84181ec69bb692d8c2baae09347739600e9f2bb695194af",
+    "versions/mashuyun-20261128-d31b81b1/可信下载.md": "b51ca0f5ef3da1e81b0af819ddd8bb9fd180975e1667ff19a24c15c7588f88d2",
+    "versions/mashuyun-20261128-d31b81b1/同机部署.md": "86f654d23e985002c6696df49d81770ed299416f93293af177e81eab7483fcfa",
+    "versions/mashuyun-20261128-d31b81b1/快速开始.md": "a3ff6d620c61330db02c8aa9ea5f68c447634c0e5311e1c3f49436e21e1918eb",
+    "versions/mashuyun-20261128-d31b81b1/环境准备.md": "0a2bcee3c765eb97e41e3a256294698f1ed4737239798e98f897b907a90a874c",
+    "versions/mashuyun-20261128-d31b81b1/维护与恢复.md": "7a705fb78e55e1305b24d724933a010a5257cb54d3fa98b883b794d612571aab"
   }
 }
