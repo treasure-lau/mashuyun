@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "mashuyun-20261229-457764d5",
+  "documentationUrl": "https://treasure-lau.github.io/mashuyun/versions/mashuyun-20261229-457764d5/",
+  "fileserviceImage": {
+    "ref": "ghcr.io/treasure-lau/mashuyun-fileservice:mashuyun-20261229-457764d5",
+    "digest": "sha256:80837219ae2889dcc77a1ae811d79af2a0af99d59833a798e6de1b2e64d63fe5"
+  },
+  "artifacts": [
+    {
+      "platform": "darwin/arm64",
+      "roles": [
+        "WORKER",
+        "FILESERVICE",
+        "COMBINED"
+      ],
+      "capabilities": [
+        "NODE_READINESS_V1",
+        "FILESERVICE_TRIAL_V1",
+        "FILE_ONBOARDING_V1",
+        "PACKAGE_INSTALL_V1",
+        "OFFLINE_IMAGES_V1"
+      ],
+      "archive": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-node-mashuyun-20261229-457764d5-darwin-arm64.tar.gz",
+        "sha256": "37fdcaffacfffaca0bfd0692cb03a2c07836e10b0f36b622ff513a4c8fb22513"
+      },
+      "verifier": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-verifier-mashuyun-20261229-457764d5-darwin-arm64",
+        "sha256": "a8d958cec3063e685a50c923fc97652c0902f751a7ca6a2f8f7914be0023b1f7"
+      }
+    },
+    {
+      "platform": "linux/amd64",
+      "roles": [
+        "WORKER",
+        "FILESERVICE",
+        "COMBINED"
+      ],
+      "capabilities": [
+        "NODE_READINESS_V1",
+        "FILESERVICE_TRIAL_V1",
+        "FILE_ONBOARDING_V1",
+        "PACKAGE_INSTALL_V1",
+        "OFFLINE_IMAGES_V1"
+      ],
+      "archive": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-node-mashuyun-20261229-457764d5-linux-amd64.tar.gz",
+        "sha256": "ae6c2bec189e78d729ebf37ceb8329e59607b59cbae79902ac37055f1df9f37d"
+      },
+      "verifier": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-verifier-mashuyun-20261229-457764d5-linux-amd64",
+        "sha256": "2702d38744ff54daacae2e14db5820cfad9e37bdf94fcda44e4a1414a9909a19"
+      }
+    },
+    {
+      "platform": "linux/arm64",
+      "roles": [
+        "FILESERVICE"
+      ],
+      "capabilities": [
+        "NODE_READINESS_V1",
+        "FILESERVICE_TRIAL_V1",
+        "FILE_ONBOARDING_V1",
+        "PACKAGE_INSTALL_V1",
+        "OFFLINE_IMAGES_V1"
+      ],
+      "archive": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-node-mashuyun-20261229-457764d5-linux-arm64.tar.gz",
+        "sha256": "5152c1d85691d95fb0d32cfbddd18a6725af26944b7d4e7deaa6e4da787227a4"
+      },
+      "verifier": {
+        "url": "https://github.com/treasure-lau/mashuyun/releases/download/mashuyun-20261229-457764d5/mashuyun-verifier-mashuyun-20261229-457764d5-linux-arm64",
+        "sha256": "939ab5d79393144023815ebf396228f3ed91afd75ff9367866773ca73e3e8418"
+      }
+    }
+  ]
+}
