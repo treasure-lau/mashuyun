@@ -1,6 +1,6 @@
 # 麻树云
 
-[客户部署文档](https://treasure-lau.github.io/mashuyun/versions/mashuyun-20261128-d31b81b1/)
+[客户部署文档](https://treasure-lau.github.io/mashuyun/versions/mashuyun-20261229-52fccfd8/)
 
 [节点工具与版本](https://github.com/treasure-lau/mashuyun/releases)
 
